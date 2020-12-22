@@ -1,5 +1,5 @@
 {
-  "name":  "ratingservice-api-specification",
+  "name": "ratingservice-api-specification",
   "version": "v1.0.0",
   "description": "This API server exposes required endpoints for managing book ratings in Nimbus Services.",
   "main": "index.js",
