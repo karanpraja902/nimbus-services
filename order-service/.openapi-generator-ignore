@@ -26,3 +26,5 @@ pom.xml
 README.md
 src/main/resources/application.properties
 src/main/java/com/nimbusservices/orderservice/api/OrderApiController.java
+src/main/java/com/nimbusservices/orderservice/model/Order.java
+src/main/java/com/nimbusservices/orderservice/model/OrderAddress.java
