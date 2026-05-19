@@ -1,18 +1,18 @@
 # Nimbus Services
 
-> Polyglot Nimbus Services using opensource technology stack like Docker and Kubernetes
+> Polyglot microservices platform using open source technology like Docker and Kubernetes
 
 ![](docs/images/logos/v1/cover-small.png)
 
-The mian purpose of this repository is to demonstrate a polyglot micoservices reference architecture and best practices for containerized environments like Kubernetes. You can find an reference implementation showing all mordern day requirements you would expect from your platform using fully opensource technology stack. The core motivation behind putting together this repo is to have a open architecture, keep it up to date and relevant with the help of community.
+The main purpose of this repository is to demonstrate a polyglot microservices reference architecture and best practices for containerized environments like Kubernetes. You can find a reference implementation showing modern platform requirements using a fully open source technology stack. The core motivation behind putting together this repo is to have an open architecture, keep it up to date, and keep it relevant with the help of the community.
 
 ## Motivation behind creating this Repo?
 
-I was designing an architecture for one of our next generation internal application. The more I thought about the architecture, I realize how important is to have an open architecture which can evolve based on current industry trends, best practices and open ideas from the awesome community. We are using this repository as our architecture playground for all of our products and I hope it can definely help many organization who are trying to adopt microservices. Having a adoptable and future proof technology architecture is very critical for growing business now-a-days.
+This architecture is designed to evolve with current industry trends, best practices, and open ideas from the community. Nimbus Services can be used as an architecture playground for teams adopting microservices and cloud native delivery. Having an adaptable and future-proof technology architecture is critical for growing systems.
 
 ## System Architecture
 
-You can find high level system architecture in below diagram. It reprents different components and opensource tools involved in the application and how they interact with each other. Although diagram says `Google Cloud Platform`, the application can be deployed to any cloud platform. Please visit [`deployment`](deployment) folder to find what all platforms are currently supported.
+You can find the high-level system architecture in the diagram below. It represents different components and open source tools involved in the application and how they interact with each other. Although the diagram says `Google Cloud Platform`, the application can be deployed to any cloud platform. Please visit the [`deployment`](deployment) folder to find which platforms are currently supported.
 
 Please follow our detailed [`Architecture guide here`](docs/architecture.md)
 
@@ -30,11 +30,11 @@ Interested to contribute to this project and not sure where to start? Please fol
 
 We are using `Terraform` as our infrastructure as code tool for this project. Initial plan is to provide `terraform` scripts for major cloud platforms to provision required resources.
 
-For detailed information, head over to our [`Infrastructure Guide`](docs/infrastructure.md). The trraform scripts can be found at [`deployment/terraform`](deployment/terraform) directory.
+For detailed information, head over to the [`Infrastructure Guide`](docs/infrastructure.md). The Terraform scripts can be found in the [`deployment/terraform`](deployment/terraform) directory.
 
 ## Deployment
 
-This application can be deployed to any major cloud platform. We are providing all kuberenetes resources under [`deployment/kubernetes`](deployment/kubernetes) directory. Please refer to [`Deployment Guide`](docs/deployment.md) for more details.
+This application can be deployed to any major cloud platform. Kubernetes resources are provided under the [`deployment/kubernetes`](deployment/kubernetes) directory. Please refer to the [`Deployment Guide`](docs/deployment.md) for more details.
 
 If you want to run the full application with supporting tools such as database, redis, api-gateway, auth server on your local system, use the script provided at [`tools/docker-compose.sh`](tools/docker-compose.sh).
 
@@ -53,10 +53,10 @@ cd nimbus-services
 
 ## Micro Services with Language and Framework
 
-1. Boostore Web Application - Typescript(Angular)
+1. Bookstore Web Application - Typescript(Angular)
 2. BookService - Java(Spring boot)
 3. OrderService - Java(Spring boot)
-4. RatingServie - NodeJS(Express)
+4. RatingService - NodeJS(Express)
 5. PromotionService - Python(Flask)
 
 ## Technology Stack & Tools
@@ -68,7 +68,7 @@ cd nimbus-services
 - ExpressJS
 - Flask
 - Angular
-- Keyclok
+- Keycloak
 - Prometheus
 - Grafana
 - Loki
